@@ -4,3 +4,5 @@ Tools: given the data formats of your original dataset what would your data proc
 Division of work: who does what
 
 Note: what tech would you use
+
+ok
